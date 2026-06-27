@@ -2,12 +2,6 @@
 
 A fast-paced, interactive web-based arcade game built using vanilla web technologies. Click, smash, and destroy the falling orbs before they disappear to rack up your highest score!
 
-### 🎮 Live Demo
-
-*(Optional: Insert your GitHub Pages or live deployment link here once hosted)*
-
-* * *
-
 ### ✨ Features
 
 *   **Dynamic Gameplay**: Fast-paced orb spawning mechanics that test your reflexes.
